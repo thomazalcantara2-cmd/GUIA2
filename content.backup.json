@@ -937,7 +937,7 @@
     "es": "Red"
   },
   "e0252": {
-    "pt": "PORTO DI MARE 1 ANDAR",
+    "pt": "DI MARE&nbsp;",
     "en": "PORTO DI MARE 1 ANDAR",
     "es": "PORTO DI MARE 1 ANDAR"
   },
@@ -947,9 +947,9 @@
     "es": "Contraseña"
   },
   "e0254": {
-    "pt": "dimare@porto",
-    "en": "dimare@porto",
-    "es": "dimare@porto"
+    "pt": "Bemvindo@27",
+    "en": "Welcome@27",
+    "es": "Bienvenido@27"
   },
   "e0255": {
     "pt": "COPIAR",

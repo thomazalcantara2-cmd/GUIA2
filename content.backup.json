@@ -501,8 +501,8 @@
   },
   "e0165": {
     "pt": "Quem ficou dentro deve apertar o botão após a porta ser fechada.É só um clique e tudo continua funcionando normalmente! 😊",
-    "en": "Anyone who's still inside should press the button after the door closes. It's just one click, and everything will keep working as usual! 😊",
-    "es": "Quien se haya quedado dentro debe pulsar el botón una vez que se haya cerrado la puerta. ¡Solo hay que hacer clic y todo seguirá funcionando con normalidad! 😊"
+    "en": "Anyone who's still inside should press the button after the door closes. It's just one click, and everything will keep working normally! 😊",
+    "es": "Quien se haya quedado dentro debe pulsar el botón una vez que se haya cerrado la puerta. ¡Basta con un clic y todo seguirá funcionando con normalidad! 😊"
   },
   "e0166": {
     "pt": "Onde fica o botão do economizador de energia, ao lado do interruptor.",
@@ -511,8 +511,8 @@
   },
   "e0167": {
     "pt": "ATENÇÃO!!! Ao sair do apartamento, todos os equipamentos e tomadas são desligados automaticamente. Apenas a geladeira permanece ligada.😊",
-    "en": "ATTENTION!!! When you leave the apartment, all appliances and outlets are automatically turned off. Only the refrigerator stays on.😊",
-    "es": "¡¡¡ATENCIÓN!!! Al salir del apartamento, todos los electrodomésticos y enchufes se apagan automáticamente. Solo la nevera permanece encendida.😊"
+    "en": "ATTENTION!!! When you leave the apartment, all appliances and outlets are automatically turned off. Only the refrigerator remains on.😊",
+    "es": "¡¡¡ATENCIÓN!!! Al salir del apartamento, todos los aparatos y enchufes se apagan automáticamente. Solo la nevera permanece encendida.😊"
   },
   "e0168": {
     "pt": "MENU",
@@ -2040,19 +2040,19 @@
     "es": "1️⃣"
   },
   "e0491": {
-    "pt": "Acesso ao condomínio",
-    "en": "Access to the condominium",
-    "es": "Acceso al condominio"
+    "pt": "Acesso ao condomínio - com porteiro",
+    "en": "Access to the condominium - with doorman",
+    "es": "Acceso al condominio - con portero"
   },
   "e0492": {
-    "pt": "Pela recepção, com porteiro presencial ou por senha de acesso.",
-    "en": "Through reception, with an on-site doorman or an access code.",
-    "es": "Por la recepción, con portero presencial o con clave de acceso."
+    "pt": "Seu acesso será realizado com o auxílio do porteiro na recepção das 9:00h à 00:00h e de 01:00 às 3:00h.",
+    "en": "Your access will be assisted by the doorman at reception from 9:00 AM to midnight and from 1:00 AM to 3:00 AM.",
+    "es": "Tu acceso será realizado con la ayuda del portero en la recepción de 9:00h a 00:00h y de 01:00h a 3:00h."
   },
   "e0493": {
-    "pt": "2️⃣",
-    "en": "2️⃣",
-    "es": "2️⃣"
+    "pt": "3️⃣",
+    "en": "3️⃣",
+    "es": "3️⃣"
   },
   "e0494": {
     "pt": "Acesso ao apartamento",
@@ -2078,5 +2078,55 @@
     "pt": "📍 R. das Piscinas Naturais, 17 - Porto de Galinhas, Ipojuca - PE, 55590-000",
     "en": "R. das Piscinas Naturais, 17 - Porto de Galinhas, Ipojuca - PE, 55590-000",
     "es": "R. das Piscinas Naturais, 17 - Porto de Galinhas, Ipojuca - PE, 55590-000"
+  },
+  "e0499": {
+    "pt": "Acesso ao condomínio - sem porteiro",
+    "en": "Access to the condominium - without doorman",
+    "es": "Acceso al condominio - sin portero"
+  },
+  "e0500": {
+    "pt": "No display do porteiro eletrônico, com a mão já posicionada na maçaneta da porta, pressione a tecla \"SENHA\".",
+    "en": "On the electronic doorman display, with your hand already on the door handle, press the \"SENHA\" (PASSWORD) key.",
+    "es": "En la pantalla del portero electrónico, con la mano ya en la manija de la puerta, presiona la tecla \"SENHA\" (CONTRASEÑA)."
+  },
+  "e0501": {
+    "pt": "2️⃣",
+    "en": "2️⃣",
+    "es": "2️⃣"
+  },
+  "e0502": {
+    "pt": "Em seguida, digite o código:",
+    "en": "Then enter the code:",
+    "es": "A continuación, introduce el código:"
+  },
+  "e0503": {
+    "pt": "Um sinal luminoso verde acenderá.",
+    "en": "A green light will turn on.",
+    "es": "Se encenderá una luz verde."
+  },
+  "e0504": {
+    "pt": "Assim que a luz verde acender, puxe imediatamente a maçaneta para abrir a porta.",
+    "en": "As soon as the green light turns on, immediately pull the handle to open the door.",
+    "es": "En cuanto se encienda la luz verde, tira de inmediato de la manija para abrir la puerta."
+  },
+  "e0505": {
+    "pt": "O sistema de segurança é programado para fechar automaticamente em poucos segundos. Por isso, a ação de abrir a porta deve ser rápida após o sinal verde. Este mesmo procedimento de acesso também pode ser utilizado pela Praça 5.",
+    "en": "The security system is set to close automatically within a few seconds. Because of this, opening the door must be done quickly after the green light. This same access procedure can also be used at Praça 5.",
+    "es": "El sistema de seguridad está programado para cerrarse automáticamente en pocos segundos. Por eso, la acción de abrir la puerta debe ser rápida después de la señal verde. Este mismo procedimiento de acceso también puede utilizarse por la Praça 5."
+  },
+  "e0506": {
+    "pt": "Importante:",
+    "en": "Important:",
+    "es": "Importante:"
+  },
+  "e0507": {
+    "pt": "Caso o porteiro não esteja presente no momento, proceda da forma abaixo:",
+    "en": "If the doorman is not present at the time, proceed as follows:",
+    "es": "Si el portero no está presente en ese momento, procede de la siguiente manera:"
+  },
+  "e0508": {
+    "pt": "e aperte a tecla SENHA novamente.",
+    "en": "and press the SENHA key again.",
+    "es": "y presiona la tecla SENHA de nuevo."
   }
 }
